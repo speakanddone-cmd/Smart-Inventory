@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Inventory</string>
+
+    <!-- Voice Prompts -->
+    <string name="speak_prompt">Speak your command</string>
+    <string name="speech_not_supported">Speech recognition not supported</string>
+
+    <!-- TTS feedback -->
+    <string name="tts_add_opened">Add screen opened</string>
+    <string name="tts_sell_opened">Sell screen opened</string>
+    <string name="tts_search_opened">Search product screen opened</string>
+    <string name="tts_daily_report">Daily report screen opened</string>
+    <string name="tts_any_day_report">Any day report screen opened</string>
+    <string name="invalid_command">Sorry, command not recognized</string>
+
+    <!-- Error messages -->
+    <string name="load_error">Error loading items</string>
+
+    <!-- Buttons -->
+    <string name="speak_command">🎙️ Speak Command</string>
+    <string name="btn_add">Add / Purchase</string>
+    <string name="btn_sell">Sell</string>
+    <string name="btn_search">Search Product</string>
+    <string name="btn_daily_report">Daily Report</string>
+    <string name="btn_any_day_report">Any Day Report</string>
+
+    <!-- Sell screen -->
+    <string name="label_listening">Listening for what you want to sell...</string>
+    <string name="label_sell">Sell Product</string>
+    <string name="hint_product">Product Name</string>
+    <string name="hint_quantity_sell">Quantity to Sell</string>
+    <string name="button_sell">Sell Product</string>
+
+    <string name="add_product">Add Product</string>
+    <string name="product_name">Product Name</string>
+    <string name="quantity_to_add">Quantity to Add</string>
+    <string name="listen_add_prompt">Listening for what you want to add...</string>
+
+    <!-- 🌐 Search screen strings -->
+    <string name="label_listening_search">Listening for what you want to search...</string>
+    <string name="label_search">Search Product</string>
+    <string name="hint_search_name">Product Name</string>
+    <string name="button_search">Search Product</string>
+
+    <string name="report_title">🧾 Daily Inventory Report</string>
+    <string name="export_button">Export to PDF</string>
+
+    <string name="pick_date">Pick a Date</string>
+    <string name="no_date_selected">No date selected</string>
+    <string name="download_report">Download Report</string>
+    <string name="export_pdf">Export to PDF</string>
+
+
+
+</resources>

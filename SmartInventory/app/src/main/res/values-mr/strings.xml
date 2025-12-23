@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">स्मार्ट इन्व्हेंटरी</string>
+    <string name="speak_prompt">तुमचा आदेश बोला</string>
+    <string name="speech_not_supported">वक्तृत्त्व ओळख समर्थीत नाही</string>
+    <string name="tts_add_opened">जोडण्याची स्क्रीन उघडली</string>
+    <string name="tts_sell_opened">विक्री स्क्रीन उघडली</string>
+    <string name="tts_search_opened">उत्पादन शोध स्क्रीन उघडली</string>
+    <string name="tts_daily_report">दैनिक अहवाल स्क्रीन उघडली</string>
+    <string name="tts_any_day_report">कोणत्याही दिवसाचा अहवाल स्क्रीन उघडली</string>
+    <string name="invalid_command">क्षमस्व, तुमचा आदेश समजला नाही.</string>
+    <string name="load_error">घटक लोड करताना त्रुटी</string>
+    <string name="speak_command">🎙️ आवाजाने आदेश द्या</string>
+    <string name="btn_add">जोडा / खरेदी</string>
+    <string name="btn_sell">विक्री करा</string>
+    <string name="btn_search">उत्पादन शोधा</string>
+    <string name="btn_daily_report">दैनिक अहवाल</string>
+    <string name="btn_any_day_report">कोणत्याही दिवसाचा अहवाल</string>
+    <string name="label_listening">तुम्ही काय विकू इच्छिता ते ऐकत आहे...</string>
+    <string name="label_sell">उत्पादन विक्री</string>
+    <string name="hint_product">उत्पादनाचे नाव</string>
+    <string name="hint_quantity_sell">विक्रीसाठी प्रमाण</string>
+    <string name="button_sell">उत्पादन विक्री करा</string>
+
+    <string name="add_product">उत्पादन जोडा</string>
+    <string name="product_name">उत्पादनाचे नाव</string>
+    <string name="quantity_to_add">जोडण्याचे प्रमाण</string>
+    <string name="listen_add_prompt">तुम्ही काय जोडू इच्छिता ते ऐकत आहे...</string>
+
+    <string name="label_listening_search">तुम्ही काय शोधू इच्छिता ते ऐकत आहे...</string>
+    <string name="label_search">उत्पादन शोधा</string>
+    <string name="hint_search_name">उत्पादनाचे नाव</string>
+    <string name="button_search">उत्पादन शोधा</string>
+
+    <string name="report_title">🧾 दैनिक इन्व्हेंटरी अहवाल</string>
+    <string name="export_button">PDF मध्ये निर्यात करा</string>
+
+    <string name="pick_date">तारीख निवडा</string>
+    <string name="no_date_selected">तारीख निवडलेली नाही</string>
+    <string name="download_report">अहवाल डाउनलोड करा</string>
+    <string name="export_pdf">PDF मध्ये निर्यात करा</string>
+
+
+
+
+
+</resources>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    android:background="@drawable/bg_gradient_yellow">
+
+    <!-- 📦 Enlarged Buttons for Core Actions -->
+    <Button
+        android:id="@+id/btnAdd"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/btn_add"
+        android:backgroundTint="#FFCE30"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnSell"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/btn_sell"
+        android:backgroundTint="#FFCE30"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnSearch"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/btn_search"
+        android:backgroundTint="#FFCE30"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnDailyReport"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/btn_daily_report"
+        android:backgroundTint="#FFCE30"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnAnyDayReport"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/btn_any_day_report"
+        android:backgroundTint="#FFCE30"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- 🎤 Big Mic Button with Black Icon -->
+    <ImageButton
+        android:id="@+id/btnSpeakCommand"
+        android:layout_width="130dp"
+        android:layout_height="130dp"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/bg_mic_green"
+        android:src="@drawable/ic_mic_white"
+        android:scaleType="centerInside"
+        android:padding="14dp"
+        android:contentDescription="Mic Button"
+        android:elevation="10dp"
+        android:animation="@anim/pulse"
+        android:foreground="?attr/selectableItemBackgroundBorderless"
+        android:clipToOutline="true" />
+
+</LinearLayout>

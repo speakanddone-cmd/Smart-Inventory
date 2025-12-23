@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "932856751832",
+    "project_id": "smartinventory-25789",
+    "storage_bucket": "smartinventory-25789.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:932856751832:android:ca50d2a1f3e28229ed19ad",
+        "android_client_info": {
+          "package_name": "com.jbs.smartinventory"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBihcp2z1LQcRa7H1oZuYsvtSl23OUPKLo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

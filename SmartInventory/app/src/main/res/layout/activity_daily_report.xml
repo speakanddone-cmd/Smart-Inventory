@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient_yellow">
+
+    <!-- Scrollable content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/btnExportDaily"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- 📅 Report Title -->
+            <TextView
+                android:id="@+id/tvReportHeading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📊 Report for today"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:layout_marginBottom="10dp"
+                android:textColor="#000000" />
+
+            <!-- 📝 Section Title -->
+            <TextView
+                android:id="@+id/tvReportListTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Items added or sold today"
+                android:visibility="gone"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <!-- 🧾 Dynamic Product List -->
+            <LinearLayout
+                android:id="@+id/layoutReportList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="24dp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- 📤 Fixed Export Button at Bottom -->
+    <Button
+        android:id="@+id/btnExportDaily"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="16dp"
+        android:backgroundTint="#FFA500"
+        android:text="DOWNLOAD TODAY'S REPORT"
+        android:textColor="@android:color/white"
+        android:textStyle="bold" />
+</RelativeLayout>

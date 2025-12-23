@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">સ્માર્ટ ઇન્વેન્ટરી</string>
+    <string name="speak_prompt">તમારું કમાન્ડ બોલો</string>
+    <string name="speech_not_supported">ભાષણ ઓળખ સમર્થિત નથી</string>
+    <string name="tts_add_opened">ઉમેરો સ્ક્રીન ખુલ્યું</string>
+    <string name="tts_sell_opened">વેચાણ સ્ક્રીન ખુલ્યું</string>
+    <string name="tts_search_opened">ઉત્પાદન શોધ સ્ક્રીન ખુલ્યું</string>
+    <string name="tts_daily_report">દૈનિક અહેવાલ સ્ક્રીન ખુલ્યું</string>
+    <string name="tts_any_day_report">કોઈપણ દિવસનો અહેવાલ સ્ક્રીન ખુલ્યું</string>
+    <string name="invalid_command">માફ કરશો, આદેશ સમજાઈ ગયો નથી.</string>
+    <string name="load_error">આઇટમ લોડ કરવામાં ભૂલ</string>
+    <string name="speak_command">🎙️ આદેશ બોલો</string>
+    <string name="btn_add">ઉમેરો / ખરીદો</string>
+    <string name="btn_sell">વેચો</string>
+    <string name="btn_search">ઉત્પાદન શોધો</string>
+    <string name="btn_daily_report">દૈનિક અહેવાલ</string>
+    <string name="btn_any_day_report">કોઈ પણ દિવસનો અહેવાલ</string>
+    <string name="label_listening">તમે શું વેચવા માંગો છો તે સાંભળી રહ્યા છે...</string>
+    <string name="label_sell">ઉત્પાદન વેચો</string>
+    <string name="hint_product">ઉત્પાદનનું નામ</string>
+    <string name="hint_quantity_sell">વેચવાના માત્રા</string>
+    <string name="button_sell">ઉત્પાદન વેચો</string>
+
+    <string name="add_product">ઉત્પાદન ઉમેરો</string>
+    <string name="product_name">ઉત્પાદનનું નામ</string>
+    <string name="quantity_to_add">ઉમેરવાની માત્રા</string>
+    <string name="listen_add_prompt">તમે શું ઉમેરવા માંગો છો તે સાંભળી રહ્યા છે...</string>
+
+    <string name="label_listening_search">તમે શું શોધવા માંગો છો તે સાંભળી રહ્યા છે...</string>
+    <string name="label_search">ઉત્પાદન શોધો</string>
+    <string name="hint_search_name">ઉત્પાદનનું નામ</string>
+    <string name="button_search">ઉત્પાદન શોધો</string>
+
+    <string name="report_title">🧾 દૈનિક ઇન્વેન્ટરી અહેવાલ</string>
+    <string name="export_button">PDF તરીકે નિકાસ કરો</string>
+
+    <string name="pick_date">તારીખ પસંદ કરો</string>
+    <string name="no_date_selected">કોઈ તારીખ પસંદ કરવામાં આવી નથી</string>
+    <string name="download_report">અહેવાલ ડાઉનલોડ કરો</string>
+    <string name="export_pdf">PDF તરીકે નિકાસ કરો</string>
+
+
+
+
+
+</resources>

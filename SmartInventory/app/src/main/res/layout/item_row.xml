@@ -1,0 +1,39 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#EEEEEE"
+    android:layout_margin="6dp">
+
+    <TextView
+        android:id="@+id/txtItemName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Item Name"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtStock"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Stock: 0"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/txtPurchases"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Purchases: -"
+        android:textSize="14sp"/>
+
+    <TextView
+        android:id="@+id/txtSales"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sales: -"
+        android:textSize="14sp"/>
+
+</LinearLayout>
